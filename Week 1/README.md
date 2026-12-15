@@ -1,6 +1,6 @@
-# Week 1 – Sales Prediction (Simple Linear Regression)
+# Week 1 – Sales Prediction (Separate Linear Regressions)
 
-Predicts **Sales** from **Quantity** and **Discount** on the Superstore dataset, evaluated with **MAE** and **R²**.
+Predicts **Sales** using two separate simple linear regression models on the Superstore dataset: one using **Quantity** and one using **Discount**. Both models are evaluated with **MAE** and **R²**.
 
 [← Back to main README](../README.md)
 
@@ -10,7 +10,7 @@ Predicts **Sales** from **Quantity** and **Discount** on the Superstore dataset,
 
 | File | Description |
 |------|-------------|
-| `Week1_Sales_Prediction.ipynb` | Full analysis with outputs visible |
+| `Week1_Sales_Prediction.ipynb` | Full analysis and code for both regression models |
 | `Sample - Superstore.csv` | Dataset (Kaggle) |
 | `README.md` | This file |
 
@@ -20,11 +20,10 @@ Predicts **Sales** from **Quantity** and **Discount** on the Superstore dataset,
 
 Build a baseline regression model that estimates the sales value of an order line.
 
-| Role | Column | Meaning |
-|------|--------|---------|
-| Feature | `Quantity` | Units in the order line |
-| Feature | `Discount` | Discount applied (0.0 – 0.8) |
-| Target | `Sales` | Sales amount in USD |
+| Model | Input feature | Target |
+|-------|---------------|--------|
+| Quantity-only regression | `Quantity` (units in the order line) | `Sales` (USD) |
+| Discount-only regression | `Discount` (0.0 – 0.8) | `Sales` (USD) |
 
 ## Dataset
 
@@ -35,25 +34,24 @@ Build a baseline regression model that estimates the sales value of an order lin
 ## Approach
 
 1. Load and inspect the data (shape, types, summary statistics)
-2. Select `X = [Quantity, Discount]` and `y = Sales`
-3. Split into train and test sets (80/20, fixed `random_state`)
-4. Train `LinearRegression` from scikit-learn
-5. Predict on the test set
-6. Evaluate with:
+2. Select `Quantity` and `Discount` as separate one-column feature sets, with `Sales` as the target
+3. Create a shared 80/20 train/test split (fixed `random_state`) so both models use the same rows
+4. Train one `LinearRegression` model per feature
+5. Generate separate predictions on the shared test set
+6. Evaluate each model with:
    - **MAE:** average prediction error in dollars (lower is better)
-   - **R²:** share of variance in `Sales` explained by the model (1 = perfect, 0 = no better than the mean)
+   - **R²:** variance explained by the model (1 = perfect, 0 = matches predicting the mean, below 0 = worse than predicting the mean)
 
 ## Results
 
-| Metric | Value |
-|--------|-------|
-| MAE | _add from notebook_ |
-| R² | _add from notebook_ |
-| Intercept | _add from notebook_ |
-| Coef. (`Quantity`) | _add from notebook_ |
-| Coef. (`Discount`) | _add from notebook_ |
+| Metric | Quantity-only model | Discount-only model |
+|--------|----------------------|----------------------|
+| MAE | $274.37 | $286.23 |
+| R² | 0.0387 | -0.0034 |
+| Intercept | 26.93 | 245.51 |
+| Coefficient | 52.6983 | -126.7518 |
 
-**Interpretation:** `Sales` correlates only weakly with `Quantity` (about 0.20) and `Discount` (about -0.03), so a low R² is expected. Sales also depend on product price, category and segment, which this baseline does not use.
+**Interpretation:** The quantity-only model explains about 3.9% of the variation in `Sales`; the discount-only model performs slightly worse than predicting the mean. `Sales` also depends on product price, category and segment, which these single-feature baselines do not use.
 
 ## Run
 
