@@ -12,6 +12,7 @@ Predicts whether a telecom customer will **churn** (leave the company) using a *
 |------|-------------|
 | `Customer_Churn_Prediction.ipynb` | Full analysis and code for the churn model |
 | `WA_Fn-UseC_-Telco-Customer-Churn.csv` | Dataset (Kaggle / IBM sample data) |
+| `images/` | Screenshots of the notebook visualizations |
 | `README.md` | This file |
 
 ---
@@ -79,11 +80,27 @@ Build a baseline classification model that predicts whether a customer will leav
 
 ## Visualizations
 
-- Churn vs no churn customer counts
-- Tenure distribution for churned and retained customers
-- Monthly charges by churn status (box plot)
-- Churn by contract type
-- Actual vs predicted churn counts on the test set
+<!-- Save each plot from the notebook into the images/ folder using the file names below, and it will appear here. -->
+
+**1. Churn vs no churn customers**
+
+<img width="580" height="455" alt="image" src="https://github.com/user-attachments/assets/9000cd9e-d6ad-4f52-a922-4bab3fc2cf73" />
+
+**2. Tenure distribution (churned vs retained)**
+
+<img width="571" height="455" alt="image" src="https://github.com/user-attachments/assets/274cc457-ed53-4c05-98ec-dce4082b21f0" />
+
+**3. Monthly charges by churn status**
+
+<img width="587" height="445" alt="image" src="https://github.com/user-attachments/assets/5b8168f3-f274-4a4a-ac8a-b9522a035ce4" />
+
+**4. Churn by contract type**
+
+<img width="580" height="455" alt="image" src="https://github.com/user-attachments/assets/659404a0-10fd-4296-ae0d-10242e126c63" />
+
+**5. Actual vs predicted churn (test set)**
+
+---
 
 ## Run
 
