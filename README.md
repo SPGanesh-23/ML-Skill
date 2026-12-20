@@ -8,7 +8,7 @@ A collection of weekly hands-on Machine Learning tasks, each in its own folder w
 
 | Week | Task | Technique | Dataset | Folder |
 |------|------|-----------|---------|--------|
-| 1 | Sales Prediction | Simple Linear Regression (MAE, R²) | Superstore (Kaggle) | [Week-1-Sales-Prediction](./Week-1-Sales-Prediction) |
+| 1 | Sales Prediction | Simple Linear Regression (MAE, R²) | Superstore (Kaggle) | [Week-1-Sales-Prediction](./Week%201)|
 
 _New weeks will be added to this table as they are completed._
 
