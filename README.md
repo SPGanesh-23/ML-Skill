@@ -9,6 +9,7 @@ A collection of weekly hands-on Machine Learning tasks, each in its own folder w
 | Week | Task | Technique | Dataset | Folder |
 |------|------|-----------|---------|--------|
 | 1 | Sales Prediction | Simple Linear Regression (MAE, R²) | Superstore (Kaggle) | [Week-1-Sales-Prediction](./Week%201)|
+| 2 | Customer Churn Prediction | Logistic Regression (Accuracy, Confusion Matrix) | Telco Customer Churn (Kaggle) | [Week-2-Customer-Churn-Prediction](./Week-2-Customer-Churn-Prediction) |
 
 _New weeks will be added to this table as they are completed._
 
@@ -19,10 +20,14 @@ _New weeks will be added to this table as they are completed._
 ```
 .
 ├── README.md                      # This file
-└── Week-1-Sales-Prediction/
+├── Week-1-Sales-Prediction/
+│   ├── README.md                  # Task-specific documentation
+│   ├── Week1_Sales_Prediction.ipynb
+│   └── Sample - Superstore.csv
+└── Week-2-Customer-Churn-Prediction/
     ├── README.md                  # Task-specific documentation
-    ├── Week1_Sales_Prediction.ipynb
-    └── Sample - Superstore.csv
+    ├── Customer_Churn_Prediction.ipynb
+    └── WA_Fn-UseC_-Telco-Customer-Churn.csv
 ```
 
 Every week follows the same layout: one folder named `Week-N-Task-Name`, containing a notebook with outputs visible, the dataset, and its own README.
