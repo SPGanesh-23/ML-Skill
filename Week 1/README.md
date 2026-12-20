@@ -60,16 +60,15 @@ Build a baseline regression model that estimates the sales value of an order lin
 
 **1. Distribution of Sales**
 
-<img width="963" height="757" alt="image" src="https://github.com/user-attachments/assets/212b3710-400e-4dc1-a75a-c74c6e8b1d45" />
+<img width="1166" height="925" alt="image" src="https://github.com/user-attachments/assets/8ae8d78d-95f2-4c91-93d5-e0a000c6a464" />
 
 **2. Sales vs Quantity (with regression line)**
 
-<img width="952" height="743" alt="image" src="https://github.com/user-attachments/assets/af6d0ec5-c0f3-48ca-8a32-24f5664e515a" />
+<img width="1183" height="925" alt="image" src="https://github.com/user-attachments/assets/94fb589e-430a-438a-a06b-46d21c76497b" />
 
 **3. Sales vs Discount (with regression line)**
 
-<img width="958" height="747" alt="image" src="https://github.com/user-attachments/assets/04fd450c-3335-47f9-b61c-8d1f83a15412" />
-
+<img width="1183" height="925" alt="image" src="https://github.com/user-attachments/assets/e0d78a05-f496-4e73-876f-63a46287cb14" />
 
 **4. R² score comparison**
 
