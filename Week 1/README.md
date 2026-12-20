@@ -12,6 +12,7 @@ Predicts **Sales** using two separate simple linear regression models on the Sup
 |------|-------------|
 | `Week1_Sales_Prediction.ipynb` | Full analysis and code for both regression models |
 | `Sample - Superstore.csv` | Dataset (Kaggle) |
+| `images/` | Screenshots of the notebook visualizations |
 | `README.md` | This file |
 
 ---
@@ -52,6 +53,29 @@ Build a baseline regression model that estimates the sales value of an order lin
 | Coefficient | 52.6983 | -126.7518 |
 
 **Interpretation:** The quantity-only model explains about 3.9% of the variation in `Sales`; the discount-only model performs slightly worse than predicting the mean. `Sales` also depends on product price, category and segment, which these single-feature baselines do not use.
+
+## Visualizations
+
+<!-- Save each plot from the notebook into the images/ folder using the file names below, and it will appear here. -->
+
+**1. Distribution of Sales**
+
+<img width="963" height="757" alt="image" src="https://github.com/user-attachments/assets/212b3710-400e-4dc1-a75a-c74c6e8b1d45" />
+
+**2. Sales vs Quantity (with regression line)**
+
+<img width="952" height="743" alt="image" src="https://github.com/user-attachments/assets/af6d0ec5-c0f3-48ca-8a32-24f5664e515a" />
+
+**3. Sales vs Discount (with regression line)**
+
+<img width="958" height="747" alt="image" src="https://github.com/user-attachments/assets/04fd450c-3335-47f9-b61c-8d1f83a15412" />
+
+
+**4. R² score comparison**
+
+<img width="1155" height="881" alt="image" src="https://github.com/user-attachments/assets/d000983e-48f4-4f2d-a110-a0c75965db3f" />
+
+---
 
 ## Run
 
