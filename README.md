@@ -9,7 +9,8 @@ A collection of weekly hands-on Machine Learning tasks, each in its own folder w
 | Week | Task | Technique | Dataset | Folder |
 |------|------|-----------|---------|--------|
 | 1 | Sales Prediction | Simple Linear Regression (MAE, R²) | Superstore (Kaggle) | [Week-1-Sales-Prediction](./Week%201)|
-| 2 | Customer Churn Prediction | Logistic Regression (Accuracy, Confusion Matrix) | Telco Customer Churn (Kaggle) | [Week-2-Customer-Churn-Prediction](./Week%202) |
+| 2 | Customer Churn Prediction | Logistic Regression (Accuracy, Confusion Matrix) | Telco Customer Churn (Kaggle) | [Week-2-Customer-Churn-Prediction](./Week-2-Customer-Churn-Prediction) |
+| 3 | Customer Segmentation | K-Means Clustering (Elbow Method, Silhouette Score) | Mall Customers (Kaggle) | [Week-3-Customer-Segmentation](./Week-3-Customer-Segmentation) |
 
 _New weeks will be added to this table as they are completed._
 
@@ -24,10 +25,14 @@ _New weeks will be added to this table as they are completed._
 │   ├── README.md                  # Task-specific documentation
 │   ├── Week1_Sales_Prediction.ipynb
 │   └── Sample - Superstore.csv
-└── Week-2-Customer-Churn-Prediction/
+├── Week-2-Customer-Churn-Prediction/
+│   ├── README.md                  # Task-specific documentation
+│   ├── Customer_Churn_Prediction.ipynb
+│   └── WA_Fn-UseC_-Telco-Customer-Churn.csv
+└── Week-3-Customer-Segmentation/
     ├── README.md                  # Task-specific documentation
-    ├── Customer_Churn_Prediction.ipynb
-    └── WA_Fn-UseC_-Telco-Customer-Churn.csv
+    ├── Week3_Customer_Segmentation.ipynb
+    └── Mall_Customers.csv
 ```
 
 Every week follows the same layout: one folder named `Week-N-Task-Name`, containing a notebook with outputs visible, the dataset, and its own README.
