@@ -9,8 +9,8 @@ A collection of weekly hands-on Machine Learning tasks, each in its own folder w
 | Week | Task | Technique | Dataset | Folder |
 |------|------|-----------|---------|--------|
 | 1 | Sales Prediction | Simple Linear Regression (MAE, R²) | Superstore (Kaggle) | [Week-1-Sales-Prediction](./Week%201)|
-| 2 | Customer Churn Prediction | Logistic Regression (Accuracy, Confusion Matrix) | Telco Customer Churn (Kaggle) | [Week-2-Customer-Churn-Prediction](./Week-2-Customer-Churn-Prediction) |
-| 3 | Customer Segmentation | K-Means Clustering (Elbow Method, Silhouette Score) | Mall Customers (Kaggle) | [Week-3-Customer-Segmentation](./Week-3-Customer-Segmentation) |
+| 2 | Customer Churn Prediction | Logistic Regression (Accuracy, Confusion Matrix) | Telco Customer Churn (Kaggle) | [Week-2-Customer-Churn-Prediction](./Week%202) |
+| 3 | Customer Segmentation | K-Means Clustering (Elbow Method, Silhouette Score) | Mall Customers (Kaggle) | [Week-3-Customer-Segmentation](./Week%203) |
 
 _New weeks will be added to this table as they are completed._
 
