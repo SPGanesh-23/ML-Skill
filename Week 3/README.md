@@ -80,27 +80,27 @@ The Elbow curve bends at k = 5. The Silhouette Score is also highest at k = 5, a
 
 **1. Distribution of Annual Income**
 
-![Distribution of Annual Income](images/income_distribution.png)
+<img width="1131" height="925" alt="image" src="https://github.com/user-attachments/assets/526d0fb9-1e3f-4f52-83bb-5980fcc61b76" />
 
 **2. Distribution of Spending Score**
 
-![Distribution of Spending Score](images/spending_distribution.png)
+<img width="1130" height="925" alt="image" src="https://github.com/user-attachments/assets/cd7a02ee-b3db-4b6b-be5f-84d655c1795a" />
 
 **3. Box plot of Annual Income**
 
-![Box Plot of Annual Income](images/income_boxplot.png)
+<img width="1142" height="881" alt="image" src="https://github.com/user-attachments/assets/f1db1110-b570-42b4-b5b0-a5aae770fbb5" />
 
 **4. Box plot of Spending Score**
 
-![Box Plot of Spending Score](images/spending_boxplot.png)
+<img width="1142" height="881" alt="image" src="https://github.com/user-attachments/assets/4bec2a0a-c4aa-400e-83a4-5b24ab216d86" />
 
 **5. Elbow Method graph**
 
-![Elbow Method](images/elbow_method.png)
+<img width="1149" height="925" alt="image" src="https://github.com/user-attachments/assets/500ec110-5438-4993-966a-a4672c8c2b81" />
 
 **6. Customer segments with centroids**
 
-![Customer Segments](images/customer_segments.png)
+<img width="1143" height="925" alt="image" src="https://github.com/user-attachments/assets/e83baef9-1b96-432e-a939-626c71a8b6ee" />
 
 ---
 
