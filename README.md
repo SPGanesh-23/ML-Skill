@@ -11,6 +11,7 @@ A collection of weekly hands-on Machine Learning tasks, each in its own folder w
 | 1 | Sales Prediction | Simple Linear Regression (MAE, R²) | Superstore (Kaggle) | [Week-1-Sales-Prediction](./Week%201)|
 | 2 | Customer Churn Prediction | Logistic Regression (Accuracy, Confusion Matrix) | Telco Customer Churn (Kaggle) | [Week-2-Customer-Churn-Prediction](./Week%202) |
 | 3 | Customer Segmentation | K-Means Clustering (Elbow Method, Silhouette Score) | Mall Customers (Kaggle) | [Week-3-Customer-Segmentation](./Week%203) |
+| 4 | EV Car Price Prediction | Ridge Regression (Alpha Tuning, MAE, RMSE, R²) | EV Cars in India | [Week-4-EV-Car-Price-Prediction](./Week%204) |
 
 _New weeks will be added to this table as they are completed._
 
@@ -29,10 +30,14 @@ _New weeks will be added to this table as they are completed._
 │   ├── README.md                  # Task-specific documentation
 │   ├── Customer_Churn_Prediction.ipynb
 │   └── WA_Fn-UseC_-Telco-Customer-Churn.csv
-└── Week-3-Customer-Segmentation/
+├── Week-3-Customer-Segmentation/
+│   ├── README.md                  # Task-specific documentation
+│   ├── Week3_Customer_Segmentation.ipynb
+│   └── Mall_Customers.csv
+└── Week-4-EV-Car-Price-Prediction/
     ├── README.md                  # Task-specific documentation
-    ├── Week3_Customer_Segmentation.ipynb
-    └── Mall_Customers.csv
+    ├── Week4_EV_Car.ipynb
+    └── ev_car_india_dataset.csv
 ```
 
 Every week follows the same layout: one folder named `Week-N-Task-Name`, containing a notebook with outputs visible, the dataset, and its own README.
