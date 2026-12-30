@@ -71,19 +71,19 @@ Metrics used:
 
 **1. Alpha vs R² score**
 
-![Alpha vs R2 Score](images/alpha_vs_r2.png)
+<img width="710" height="567" alt="image" src="https://github.com/user-attachments/assets/1cacc313-47b0-461e-9dd8-1dfc44cd5065" />
 
 **2. Alpha vs RMSE**
 
-![Alpha vs RMSE](images/alpha_vs_rmse.png)
+<img width="703" height="567" alt="image" src="https://github.com/user-attachments/assets/68d2b0e1-8eb6-468c-8926-71454d454664" />
 
 **3. Alpha vs MAE**
 
-![Alpha vs MAE](images/alpha_vs_mae.png)
+<img width="698" height="567" alt="image" src="https://github.com/user-attachments/assets/b22d26b5-cbd8-4cd0-9346-6de5d9ae3079" />
 
 **4. Actual vs predicted price**
 
-![Actual Price vs Predicted Price](images/actual_vs_predicted.png)
+<img width="697" height="562" alt="image" src="https://github.com/user-attachments/assets/e81855ef-1b9b-4ad0-8529-11cca4c5027b" />
 
 ---
 
